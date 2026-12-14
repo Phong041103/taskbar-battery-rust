@@ -26,4 +26,3 @@ cargo build --release
 - **Tai nghe Classic Bluetooth (AirPods, Sony, Galaxy Buds...):** Đọc thuộc tính pin mà Windows lưu qua SetupAPI (`DEVPKEY_Device_BatteryPercentage`).
 - **Giao diện Taskbar Windows 11:** Tự động bám sát bên trái khay hệ thống (`TrayNotifyWnd`), tự đổi màu chữ theo Dark/Light mode của Windows và tô đỏ khi pin ≤ 15%.
 - **Menu chuột phải:** Nhấp chuột phải vào cụm % pin trên taskbar để chọn **Làm mới ngay (Refresh)** hoặc **Thoát (Exit)**.
-"# taskbar-battery-rust" 

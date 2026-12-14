@@ -169,7 +169,7 @@ fn read_classic_bluetooth_devices() -> Vec<DeviceBattery> {
     unsafe {
         let Ok(hdevinfo) = SetupDiGetClassDevsW(
             None,
-            Some(windows::core::w!("BTHENUM")),
+            windows::core::w!("BTHENUM"),
             None,
             DIGCF_ALLCLASSES | DIGCF_PRESENT,
         ) else {
